@@ -2,7 +2,7 @@
 
 ## First run  
 * Downloading and installing  
-* Starting server
+* [Starting server](https://github.com/SkewPL/SensorsHub/wiki/Starting-server)
 
 ## Sending data
 * [Creating a sensor](https://github.com/SkewPL/SensorsHub/wiki/Creating-a-sensor)
