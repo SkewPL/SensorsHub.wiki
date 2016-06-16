@@ -29,6 +29,6 @@ message - Human readable message, what went wrong / what succeed.
 **110** - No "sensorid" argument found, you need to specify which sensor you want to update. e.g. "/sensorid,0"
 **111** - Sensor with supplied id does not exist, make sure that ID is correct and sensor exist.  
 **112** - Token is not supplied or is wrong. e.g. "/token,VMSC80DWGLVB3YSY"  
-**113** - Parsing url error, all fields must be floats. e.g. "?field1=value1&field2=value2"  
+**113** - Parsing url error, all fields must be floats. e.g. "?field1=value1&field2=value2"    
 **10** - Everything ok, all fields has been updated.  
 
