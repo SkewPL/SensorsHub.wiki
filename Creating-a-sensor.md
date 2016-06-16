@@ -1,4 +1,4 @@
-To create a new sensor:  
+### Creating new sensor
   
 * Go to the **Sensors** page, and login with your credentials (Default admin/admin)
 * At the bottom you can see "Add new" section, fill out all fields:  
