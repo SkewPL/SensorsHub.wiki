@@ -4,7 +4,7 @@ First off, you need to create your sensor, if you haven't done that already see:
 When you have your own SensorID and Token, you can send data to the SensorsHub easly. Each sensor can have multiple fields, for e.g. Temperature outside, Temperature inside, Battery. Appropriate fields will be created automatically when you first send data to them. So, let's begin!  
 
 ### Sending data
-To send a data, you need to make a GET request to the following URL:  
+To send the data, you need to make a GET request to the following URL:  
   
 `http://yourip/api/action,append/sensorid,YOURSENSORID/token,YOURTOKEN/?field1=value1&field2=value2&field3=value3`  
   
