@@ -1,10 +1,14 @@
-### Creating a sensor
-First off, you need to create your sensor, if you haven't done that already see: [Creating a sensor](https://github.com/SkewPL/SensorsHub/wiki/Creating-a-sensor)  
+## Requirements  
+You need unique SENSORID and own TOKEN. IF you already have these, great! You can now proceed.  
   
-When you have your own SensorID and Token, you can send data to the SensorsHub easly. Each sensor can have multiple fields, for e.g. Temperature outside, Temperature inside, Battery. Appropriate fields will be created automatically when you first send data to them. So, let's begin!  
-
-### Sending data
-To send the data, you need to make a GET request to the following URL:  
+Otherwise, there are two ways to obtain them:  
+ * Manually from user, as you can see [HERE](http://)  
+ * Automatically through registration (recommended), to see how: [Registering new sensor](http://)  
+  
+### Sending data  
+Each sensor can have multiple fields, for e.g. Temperature outside, Temperature inside, Battery. Appropriate fields will be created automatically when you first send data to them. So, let's begin!  
+  
+To send the data, just make a GET request to the following URL:  
   
 `http://yourip/api/action,append/sensorid,YOURSENSORID/token,YOURTOKEN/?field1=value1&field2=value2&field3=value3`  
   
