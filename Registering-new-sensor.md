@@ -22,7 +22,7 @@ Where:
 display_name - Display name, for e.g. "Temperature"  
 unit - Unit, for e.g. "C"  
 icon - Font awesome icon, for. e.g. "fa-sun-o"  
-color - Color of the field in hex format, without hashtag. for e.g. "FF0000"
+color - Color of the field in hex format, without hashtag. for e.g. "FF0000"  
 **value** - Value for the key  
   
 Example:  
