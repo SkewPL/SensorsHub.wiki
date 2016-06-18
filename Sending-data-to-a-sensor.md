@@ -5,7 +5,7 @@ Otherwise, there are two ways to obtain them:
  * Manually from user, as you can see [HERE](http://)  
  * Automatically through registration (recommended), to see how: [Registering new sensor](http://)  
   
-### Sending data  
+## Sending data  
 Each sensor can have multiple fields, for e.g. Temperature outside, Temperature inside, Battery. Appropriate fields will be created automatically when you first send data to them. So, let's begin!  
   
 To send the data, just make a GET request to the following URL:  
@@ -20,7 +20,7 @@ Below is example for one of my sensors:
   
 `http://sensors.skew.tk/api/action,append/sensorid,0/token,VMSC80DWGLVB3YSY/?temp1=24.1&temp2=16.2&bat=4.01`  
   
-### Response  
+## Response  
 Response is in JSON format, these two fields are always present:  
 code - Response code, values from 0 to 99 mean success, and from 100 to 200 mean error. More explanation below.  
 message - Human readable message, what went wrong / what succeed.  
