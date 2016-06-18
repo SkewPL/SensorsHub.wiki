@@ -14,6 +14,18 @@ To register sensor you need to make a GET request to the following url:
   
 You can also send values for fields in GET format like this:  
   
+`?field,key=value&another_field,key=value`
+  
+Where:  
+**field** - Unique, all lowercase field name. Later you will send data to the sensorshub using this name, for e.g. "temp"  
+**key** - Key to set, one of the following:  
+display_name - Display name, for e.g. "Temperature"  
+unit - Unit, for e.g. "C"  
+icon - Font awesome icon, for. e.g. "fa-sun-o"  
+color - Color of the field in hex format, without hashtag. for e.g. "FF0000"
+  
+Example:  
+  
 `http://yourip/api/action,register/title,Hello%20World/description,Hello?bat,display_name=Battery&bat,unit=v&bat,icon=fa-battery-full&bat,color=00AAFF&temp,display_name=Thermometer`  
   
 In above example we are sending two fields: bat, with display_name, unit, icon and color as well as temp field, with just display_name.  
