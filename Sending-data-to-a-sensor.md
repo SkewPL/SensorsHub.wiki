@@ -1,8 +1,8 @@
 ## Requirements  
 **You need unique SENSORID and own TOKEN.** If you already have these, great! You can proceed to the "Sending data"  
 Otherwise, there are two ways to obtain them:  
- * Manually from user, as you can see [HERE](http://)  
- * Automatically through registration (recommended), to see how: [Registering new sensor](http://)  
+ * Manually from user, which is not recommended 
+ * Automatically through registration (recommended), to see how: [Registering new sensor](https://github.com/SkewPL/SensorsHub/wiki/Registering-new-sensor)  
   
 ## Sending data  
 Each sensor can have multiple fields, for e.g. Temperature outside, Temperature inside, Battery. Appropriate fields will be created automatically when you first send data to them. So, let's begin!  
