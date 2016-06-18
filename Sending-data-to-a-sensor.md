@@ -1,6 +1,5 @@
 ## Requirements  
-You need unique SENSORID and own TOKEN. IF you already have these, great! You can now proceed.  
-  
+**You need unique SENSORID and own TOKEN.** If you already have these, great! You can proceed to the "Sending data"  
 Otherwise, there are two ways to obtain them:  
  * Manually from user, as you can see [HERE](http://)  
  * Automatically through registration (recommended), to see how: [Registering new sensor](http://)  
