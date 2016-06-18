@@ -8,4 +8,4 @@
 
 # For developers
 * [Sending data to a sensor](https://github.com/SkewPL/SensorsHub/wiki/Sending-data-to-a-sensor)
-* Registering new sensor  
+* [Registering new sensor](https://github.com/SkewPL/SensorsHub/wiki/Registering-new-sensor)  
