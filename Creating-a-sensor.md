@@ -10,4 +10,5 @@ If your sensor, for some reason, does not support automatic registration, you ca
 **Description **- Description of the sensor. e.g. ESP8266 with two DS18B20 thermometers  
 * Click on "Create sensor" button. Now it should appear on the list  
 * Sensorid and token for your new sensor you can find after clicking "Edit sensor" button  
+  
 That's it! Now you can configure your sensor, supplying it with SensorID and Token.
