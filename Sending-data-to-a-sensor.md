@@ -26,10 +26,7 @@ code - Response code, values from 0 to 99 mean success, and from 100 to 200 mean
 message - Human readable message, what went wrong / what succeed.  
   
 ### Response codes  
-**Global values:**  
 **100** - No "action" argument found, you need to specify what you want to do. e.g. "/api/action,append"  
-  
-**Append action:**  
 **110** - No "sensorid" argument found, you need to specify which sensor you want to update. e.g. "/sensorid,0"  
 **111** - Sensor with supplied id does not exist, make sure that ID is correct and sensor exist.  
 **112** - Token is not supplied or is wrong. e.g. "/token,VMSC80DWGLVB3YSY"  
