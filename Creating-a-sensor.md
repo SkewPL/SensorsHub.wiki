@@ -11,4 +11,6 @@ If your sensor, for some reason, does not support automatic registration, you ca
 * Click on "Create sensor" button. Now it should appear on the list  
 * Sensorid and token for your new sensor you can find after clicking "Edit sensor" button  
   
+**Make sure that nobody will ever know the Token!**  
+  
 That's it! Now you can configure your sensor, supplying it with SensorID and Token.
