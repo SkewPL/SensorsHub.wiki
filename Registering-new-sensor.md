@@ -1,5 +1,5 @@
 ## Make sure we need registering    
-1. First off, try to [send data](https://github.com/SkewPL/SensorsHub/wiki/Sending-data-to-a-sensor) with random/previously used token and sensorid, if you are receiving error code: 111, that means sensor does not exist. This will make sure that we need registering. Proceed to step 2.  
+1. First off, try to [send data](https://github.com/SkewPL/SensorsHub/wiki/Sending-data-to-SensorsHub) with random/previously used token and sensorid, if you are receiving error code: 111, that means sensor does not exist. This will make sure that we need registering. Proceed to step 2.  
 2. Register your sensor (see below), you must supply title and description, fields are optional but recommended.  
 3. If everything is ok, in response you should see your new "token" and "sensorid". Neat!  
 4. Save them in some reliable place, for e.g. Flash memory of your microcontroler.  
