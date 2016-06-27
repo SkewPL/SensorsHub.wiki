@@ -7,5 +7,5 @@
 * [Adding a sensor manually](https://github.com/SkewPL/SensorsHub/wiki/Creating-a-sensor)
 
 # For developers
-* [Sending data to a sensor](https://github.com/SkewPL/SensorsHub/wiki/Sending-data-to-SensorsHub)
+* [Sending data to SensorsHub](https://github.com/SkewPL/SensorsHub/wiki/Sending-data-to-SensorsHub)
 * [Registering new sensor](https://github.com/SkewPL/SensorsHub/wiki/Registering-new-sensor)  
