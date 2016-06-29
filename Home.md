@@ -2,7 +2,7 @@
 
 # For users
 * [Downloading and installing](https://github.com/SkewPL/SensorsHub/wiki/Downloading-and-installing)  
-* [Starting server](https://github.com/SkewPL/SensorsHub/wiki/Starting-server)
+* [Starting server](https://github.com/SkewPL/SensorsHub/wiki/Starting-server) <- Needs updating
 * Adding a sensor automatically  
 * [Adding a sensor manually](https://github.com/SkewPL/SensorsHub/wiki/Creating-a-sensor)
 
