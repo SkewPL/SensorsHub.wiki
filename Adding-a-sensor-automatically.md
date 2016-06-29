@@ -1,5 +1,5 @@
 ## Configuring sensor
- - You need to supply your sensor with ip and port to where SensorsHub lives. It depends on sensor.  
+ - You need to supply your sensor with *ip* and *port* to where SensorsHub lives. It depends on sensor.  
  - If your sensor know these two values, it can ask SensorsHub for registration.
 
 ## Activating sensor
