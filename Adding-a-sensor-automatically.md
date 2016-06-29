@@ -3,6 +3,6 @@
  - If your sensor know these two values, it can ask SensorsHub for registration.
 
 ## Activating sensor
-* Go to the **Settings** page, and login with your credentials (Default admin/admin)  
-* Then, go to the "Sensors"  
-* You should see your sensor in "Disabled sensors" section. You can enable it by clicking on "Enable". That's it!
+* Go to the *Settings* page, and login with your credentials (Default admin/admin)  
+* Then, go to the *Sensors* subpage  
+* You should see your sensor in *Disabled sensors* section. You can enable it by clicking on *Enable*. That's it!
