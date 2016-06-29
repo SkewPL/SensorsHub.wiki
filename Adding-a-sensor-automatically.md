@@ -1,2 +1,8 @@
-## Creating new sensor automatically  
-If your sensor supports that feature, everything you need to do is supply your sensor with ip and port where Sensorshub is running. Your sensor will connect with SensorsHub and ask it for registration. Then you need to go to the Settings -> Sensors and activate it. Done!
+## Configuring sensor
+ - You need to supply your sensor with ip and port to where SensorsHub lives. It depends on sensor.  
+ - If your sensor know these two values, it can ask SensorsHub for registration.
+
+## Activating sensor
+* Go to the **Settings** page, and login with your credentials (Default admin/admin)  
+* Then, go to the "Sensors"  
+* You should see your sensor in "Disabled sensors" section. You can enable it by clicking on "Enable". That's it!
