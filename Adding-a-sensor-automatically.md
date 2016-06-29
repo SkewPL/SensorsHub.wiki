@@ -1,0 +1,2 @@
+## Creating new sensor automatically  
+If your sensor supports that feature, everything you need to do is supply your sensor with ip and port where Sensorshub is running. Your sensor will connect with SensorsHub and ask it for registration. Then you need to go to the Settings -> Sensors and activate it. Done!
