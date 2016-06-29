@@ -1,5 +1,5 @@
-## Creating new sensor manually
-If your sensor, for some reason, does not support automatic registration, you can manually generate SensorID and Token, that your sensor need to send data. It's pretty easy:  
+## Adding new sensor manually
+If your sensor, for some reason, does not support automatic registration, you need to manually generate SensorID and Token for your sensor. It's pretty easy:  
   
 * Go to the **Settings** page, and login with your credentials (Default admin/admin)  
 * Then, go to the "Sensors"  
@@ -7,7 +7,7 @@ If your sensor, for some reason, does not support automatic registration, you ca
 **Title** - Title of the sensor. e.g. My room  
 **Description** - Description of the sensor. e.g. ESP8266 with two DS18B20 thermometers  
 * Click on "Create sensor" button. Now it should appear on the list  
-* Sensorid and token for your new sensor you can find after clicking "Edit sensor" button  
+* You can find Sensorid and Token for your new sensor after clicking "Edit sensor" button  
   
 **Make sure that nobody will ever know the Token!**  
   
