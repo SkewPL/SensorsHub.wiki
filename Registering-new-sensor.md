@@ -1,3 +1,4 @@
+![Sensors and fields](http://i.imgur.com/6fymbqk.png)
 ## Make sure we need registering    
 1. Try to [send data](https://github.com/SkewPL/SensorsHub/wiki/Sending-data-to-SensorsHub) with random/previously used *token* and *sensorid*, if you are receiving error code: 111, that means sensor does not exist. This will make sure that we need registering. Proceed to step 2.  
 2. Register your sensor (see below), you must supply *title* and *description*, fields are optional but recommended.  
